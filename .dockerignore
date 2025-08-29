@@ -1,0 +1,9 @@
+.git/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+alembic/__pycache__/
